@@ -4,6 +4,7 @@ cd ~/.local/share/Steam/steamapps/common/
 cd 'Proton 11.0'
 wget https://github.com/81bx/From-Proton11.0-To-CachyOS-Proton/releases/download/Release/CachyOS-Proton.zip
 unzip CachyOS-Proton.zip
+rm CachyOS-Proton.zip
 
 "cat"<<EOF
 Installing is done!
